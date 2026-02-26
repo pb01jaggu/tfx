@@ -110,7 +110,6 @@ RUN conda create -y -n tfdv-build python=3.10 && \
     binutils_linux-64=2.40 \
     ld_impl_linux-64=2.40
 
-ENV PATH=/opt/conda/envs/tfdv-build/bin:${PATH}
 ENV CC=/opt/conda/envs/tfdv-build/bin/x86_64-conda-linux-gnu-gcc
 ENV CXX=/opt/conda/envs/tfdv-build/bin/x86_64-conda-linux-gnu-g++
 ENV LD=/opt/conda/envs/tfdv-build/bin/x86_64-conda-linux-gnu-ld
